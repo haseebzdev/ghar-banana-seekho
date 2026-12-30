@@ -1,0 +1,92 @@
+{
+  "materials": [
+    {
+      "id": "cement",
+      "name": "Cement",
+      "unit": "50 kg bori",
+      "marketLow": 1500,
+      "marketHigh": 1700,
+      "note": "PBS ka hafta-war retail average. Brand aur sheher ke hisaab se farq hota hai.",
+      "points": [
+        { "date": "2020-01-05", "value": 511, "source": "Profit / Arif Habib (north)", "url": "https://profit.pakistantoday.com.pk/2020/08/08/is-the-cement-cartel-back-in-action" },
+        { "date": "2020-04-15", "value": 497, "source": "Profit / Arif Habib (north)", "url": "https://profit.pakistantoday.com.pk/2020/08/08/is-the-cement-cartel-back-in-action" },
+        { "date": "2020-07-23", "value": 553, "source": "Profit / PBS", "url": "https://profit.pakistantoday.com.pk/2020/07/26/govt-take-notice-of-spike-in-cement-prices-in-northern-region" },
+        { "date": "2021-06-04", "value": 609, "source": "Dawn (north)", "url": "https://www.dawn.com/news/1627805" },
+        { "date": "2021-11-15", "value": 750, "source": "Express Tribune (Rawalpindi)", "url": "https://tribune.com.pk/story/2336113/prices-of-construction-material-soared-in-2021" },
+        { "date": "2022-03-04", "value": 763, "low": 760, "high": 765, "source": "Pakistan Today / Topline (north)", "url": "https://www.pakistantoday.com.pk/2022/03/04/cement-prices-rises-up-to-rs15-a-bag" },
+        { "date": "2022-03-13", "value": 870, "source": "Daily Pakistan (Lahore)", "url": "https://en.dailypakistan.com.pk/13-Mar-2022/cement-price-increased-by-rs125-per-bag" },
+        { "date": "2022-06-30", "value": 1000, "source": "Business Recorder / PBS (1,000 se upar)", "url": "https://www.brecorder.com/news/40182967" },
+        { "date": "2023-01-15", "value": 1035, "low": 995, "high": 1065, "source": "RightDeed brand list", "url": "https://www.rightdeed.com/blog/1027/cement-bag-prices-in-pakistan-in-january-2023" },
+        { "date": "2023-12-01", "value": 1271, "source": "Pakistan Observer / PBS (north)", "url": "https://pakobserver.net/cement-prices-move-up-in-pakistan-check-december-rates-here/" },
+        { "date": "2024-06-27", "value": 1276, "source": "Mettis Global / PBS", "url": "https://mettisglobal.news/cement-prices-surge-in-pakistan/" },
+        { "date": "2024-07-04", "value": 1409, "source": "Mettis Global / PBS", "url": "https://mettisglobal.news/cement-prices-surge-in-pakistan/" },
+        { "date": "2025-10-09", "value": 1395, "source": "Minute Mirror / PBS", "url": "https://minutemirror.com.pk/cement-prices-surge-by-rs201-per-bag-in-a-year-642807/" },
+        { "date": "2025-12-11", "value": 1417, "low": 1389, "high": 1445, "source": "24 News / PBS", "url": "https://www.24newshd.tv/16-Dec-2025/cement-prices-record-weekly-increase-across-pakistan-pbs" },
+        { "date": "2026-02-03", "value": 1415, "low": 1380, "high": 1450, "source": "ARY News", "url": "https://arynews.tv/cement-price-today-in-pakistan-february-3-2026-update.amp" },
+        { "date": "2026-06-13", "value": 1558, "low": 1505, "high": 1610, "source": "ARY News", "url": "https://arynews.tv/cement-price-today-in-pakistan-june-13-2026" },
+        { "date": "2026-10-08", "value": 1596, "source": "Minute Mirror / PBS", "url": "https://minutemirror.com.pk/cement-prices-surge-by-rs201-per-bag-in-a-year-642807/" },
+        { "date": "2026-12-04", "value": 1574, "source": "ARY News / PBS", "url": "https://arynews.tv/cement-prices-show-mixed-trends-in-pakistan" },
+        { "date": "2026-12-24", "value": 1557, "low": 1534, "high": 1608, "source": "ConstructionCostPK / PBS", "url": "https://constructioncostpk.com/construction-material-rates/" }
+      ]
+    },
+    {
+      "id": "sariya",
+      "name": "Sariya",
+      "unit": "kilo",
+      "marketLow": 250,
+      "marketHigh": 275,
+      "note": "Mill aur dealer ke rates. Grade 60 mehnga hota hai, brand ke hisaab se bhi farq hai.",
+      "points": [
+        { "date": "2020-02-01", "value": 100, "source": "Dawn (ABAD ka andaza)", "url": "https://www.dawn.com/news/1639244" },
+        { "date": "2020-11-15", "value": 112, "low": 110, "high": 113, "source": "Dawn", "url": "https://www.dawn.com/news/1639244" },
+        { "date": "2021-08-06", "value": 167, "low": 165, "high": 167, "source": "Dawn", "url": "https://www.dawn.com/news/1639244" },
+        { "date": "2021-10-21", "value": 188, "low": 186, "high": 188, "source": "Express Tribune", "url": "https://tribune.com.pk/story/2325839/prices-of-steel-rebar-increase-again" },
+        { "date": "2021-12-07", "value": 198, "low": 195, "high": 198, "source": "Dawn", "url": "https://www.dawn.com/news/1662749" },
+        { "date": "2022-06-13", "value": 231, "low": 229, "high": 231, "source": "Dawn", "url": "https://www.dawn.com/news/1694752" },
+        { "date": "2022-12-28", "value": 225, "low": 223, "high": 226, "source": "Dawn", "url": "https://www.dawn.com/news/1732031/steel-bar-hits-new-peak-of-rs243500" },
+        { "date": "2023-01-17", "value": 244, "source": "Dawn", "url": "https://www.dawn.com/news/1732031/steel-bar-hits-new-peak-of-rs243500" },
+        { "date": "2023-02-09", "value": 280, "source": "ARY News", "url": "https://arynews.tv/steel-price-hits-all-time-high-in-pakistan" },
+        { "date": "2023-08-19", "value": 285, "low": 280, "high": 290, "source": "HamariWeb", "url": "https://enews.hamariweb.com/pakistan/saria-rate-in-pakistan-steel-bar-prices-increased-by-10/" },
+        { "date": "2023-10-31", "value": 262, "low": 259, "high": 264, "source": "Samaa / JS Research", "url": "https://www.samaa.tv/208734032-steel-bar-rates-surge-second-price-hike-in-week" },
+        { "date": "2023-11-07", "value": 269, "low": 266, "high": 272, "source": "Samaa / JS Research", "url": "https://www.samaa.tv/208734032-steel-bar-rates-surge-second-price-hike-in-week" },
+        { "date": "2024-03-15", "value": 260, "source": "Dawn / PALSP", "url": "https://www.dawn.com/news/1904145" },
+        { "date": "2025-04-14", "value": 240, "source": "Dawn / PALSP", "url": "https://www.dawn.com/news/1904145" },
+        { "date": "2025-11-27", "value": 220, "source": "ProPakistani", "url": "https://propakistani.pk/2025/11/27/pakistans-iron-and-steel-scrap-imports-hit-all-time-high-in-october/" },
+        { "date": "2026-01-04", "value": 225, "low": 220, "high": 230, "source": "Dawn", "url": "https://www.dawn.com/news/1964990" },
+        { "date": "2026-10-20", "value": 262, "low": 258, "high": 265, "source": "Tarmal / Daily Qudrat", "url": "https://tarmalconstruction.com/steel-rate-in-pakistan/" },
+        { "date": "2026-12-23", "value": 263, "low": 250, "high": 277, "source": "Glorious Builders rate list", "url": "https://gloriousbuilders.com/steel-prices-in-pakistan/" }
+      ]
+    },
+    {
+      "id": "grey",
+      "name": "Grey structure",
+      "unit": "sq ft, material ke saath",
+      "marketLow": 2500,
+      "marketHigh": 3800,
+      "note": "Contractors ke andaze, 2022 se. Sheher, design aur material ki quality se farq hota hai.",
+      "points": [
+        { "date": "2022-03-15", "value": 2250, "low": 2200, "high": 2500, "source": "TeamOverCS", "url": "https://teamovercs.com/blog/grey-structure-cost-for-house-construction-2026.html" },
+        { "date": "2023-07-01", "value": 2350, "low": 2200, "high": 2500, "source": "DBL yearly list", "url": "https://d-b-l.com/grey-structure-cost-per-square-foot-pakistan/" },
+        { "date": "2024-07-01", "value": 2575, "low": 2400, "high": 2750, "source": "DBL yearly list", "url": "https://d-b-l.com/grey-structure-cost-per-square-foot-pakistan/" },
+        { "date": "2025-08-01", "value": 2679, "source": "Wajid Construction (Lahore)", "url": "https://www.wajidconstruction.com/grey-structure-construction-cost/" },
+        { "date": "2026-10-16", "value": 3056, "low": 2610, "high": 3632, "source": "ConstructionCostPK (Lahore)", "url": "https://constructioncostpk.com/grey-structure-cost-calculator/" },
+        { "date": "2026-11-04", "value": 3150, "low": 2800, "high": 3500, "source": "Milkiyat", "url": "https://milkiyat.com/articles/grey-structure-cost-per-sq-ft" }
+      ]
+    },
+    {
+      "id": "mazdoori",
+      "name": "Mazdoori",
+      "unit": "sq ft, sirf labour",
+      "marketLow": 450,
+      "marketHigh": 850,
+      "note": "Grey structure ka labour-only theka. Purane saalon ka record kam milta hai.",
+      "points": [
+        { "date": "2021-07-01", "value": 425, "source": "Shelters Engineering (Lahore)", "url": "https://sheltersengineering.com/gray-structure-cost/" },
+        { "date": "2024-07-01", "value": 489, "source": "Shelters Engineering (Lahore)", "url": "https://sheltersengineering.com/gray-structure-cost/" },
+        { "date": "2026-05-15", "value": 600, "low": 450, "high": 750, "source": "Which.pk / The M Square", "url": "https://which.pk/property/guides/house-construction-cost-pakistan/" },
+        { "date": "2026-10-16", "value": 680, "low": 520, "high": 900, "source": "ConstructionCostPK (Lahore)", "url": "https://constructioncostpk.com/grey-structure-cost-calculator/" },
+        { "date": "2026-11-04", "value": 700, "low": 550, "high": 850, "source": "Milkiyat", "url": "https://milkiyat.com/articles/construction-labour-rate-per-sq-ft-in-pakistan-" }
+      ]
+    }
+  ]
+}
