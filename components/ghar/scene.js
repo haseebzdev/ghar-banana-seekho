@@ -83,12 +83,12 @@ function buildParts() {
   pillars(F0, S1, 1.42, 0.9);
 
   /* deewarein block se */
-  const blocks = (base, top, from, shift) => WALLS.forEach(([d, at, a, b, holes], wi) => {
+  const blocks = (base, top, from, shift, span = 0.72) => WALLS.forEach(([d, at, a, b, holes], wi) => {
     const H = 0.24, L = 0.5, rows = Math.round((top - base) / H), h = (top - base) / rows;
     for (let r = 0; r < rows; r++) for (let u = a - (r % 2 ? L / 2 : 0); u < b - 0.02; u += L) {
       const u0 = Math.max(u, a), u1 = Math.min(u + L, b), y = base + r * h, mid = (u0 + u1) / 2, ym = y + h / 2 - shift;
       if (u1 - u0 < 0.06 || holes.some(([p, q, lo, hi]) => mid > p && mid < q && ym > lo && ym < hi)) continue;
-      const g = 0.012, col = BLOCK[Math.floor(rand(list.length) * 4)], t = from + (r / rows) * 0.72 + ((mid - a) / (b - a)) * 0.08 + (wi % 4) * 0.015;
+      const g = 0.012, col = BLOCK[Math.floor(rand(list.length) * 4)], t = from + (r / rows) * span + ((mid - a) / (b - a)) * 0.08 + (wi % 4) * 0.015;
       d === "x" ? B(u0 + g, u1 - g, y + g, y + h - g, at - 0.07, at + 0.07, col, t, 0.1, 6.93) : B(at - 0.07, at + 0.07, y + g, y + h - g, u0 + g, u1 - g, col, t, 0.1, 6.93);
     }
   });
@@ -108,7 +108,7 @@ function buildParts() {
   };
   slab(S1, F0, 3, true);
   pillars(F1, S2, 4.02, 0.7);
-  blocks(F1, S2, 4.22, 3.505);
+  blocks(F1, S2, 4.2, 3.505, 0.58);
   slab(S2, F1, 5, false);
 
   /* site ka saman */
