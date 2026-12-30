@@ -324,3 +324,23 @@ h1{font-size:clamp(2.3rem,4.2vw,3.55rem);line-height:1.1;margin:14px 0 16px}
  #fontBtn{font-size:.72rem;padding:6px 9px}
  h1{font-size:1.78rem}
 }
+
+/* ===== QA fix round ===== */
+.nav{flex-wrap:nowrap}
+.logo{white-space:nowrap;flex:none}
+.nav nav{flex-wrap:nowrap;gap:16px;min-width:0}
+.nav nav a{white-space:nowrap}
+@media(max-width:1180px){.nav nav a:nth-child(7){display:none}}
+@media(max-width:1080px){.nav nav{gap:12px}.nav nav a{font-size:.66rem}}
+.result .btn.ghost{color:#fff;border-color:rgba(255,255,255,.75);background:transparent}
+.result .btn.ghost:hover{background:#fff;color:var(--navy);border-color:#fff}
+#rates.section{padding-left:clamp(16px,4vw,40px);padding-right:clamp(16px,4vw,40px)}
+#rates .dark{box-shadow:none;border:1.5px solid var(--ink)}
+footer{padding-bottom:34px;margin-bottom:0}
+.footMark{margin-bottom:24px}
+@media(max-width:640px){
+ .logo{font-size:.78rem}
+ #rates .dark{box-shadow:none}
+ footer{padding:34px 16px 28px}
+ .footMark{margin-bottom:18px}
+}
