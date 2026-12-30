@@ -7,7 +7,7 @@ const X0 = toTime("2020-01-01");
 const EVENTS = [
   { from: "2021-06-01", to: "2023-12-31", text: "2021 se 23, jhatka", short: "2021-23 jhatka" },
   { from: "2024-07-01", text: "Jul 2024, excise", short: "Excise" },
-  { from: "2026-03-01", to: "2026-12-31", text: "2026, izafa", short: "2026" },
+  { from: "2026-03-01", to: "2026-12-31", text: "2026, phir mehnga", short: "2026" },
 ];
 
 const niceStep = (max) => {
@@ -59,7 +59,7 @@ export default function PriceChart({ m, a, b }) {
     <div className="chart" ref={ref}>
       <div ref={box} className="chart-box" onPointerMove={pick} onPointerDown={pick} onPointerLeave={() => setHover(null)}>
         <svg width={w} height={H} viewBox={`0 0 ${w} ${H}`} role="img"
-          aria-label={`${m.name} ka rate 2020 se ${lastYear} tak. Pehla record ${rs(m.points[0].value)}, taza ${rs(m.points.at(-1).value)}.`}>
+          aria-label={`${m.name} ka rate 2020 se ${lastYear} tak. Pehla record ${rs(m.points[0].value)}, naya ${rs(m.points.at(-1).value)}.`}>
           {EVENTS.map((ev) => {
             const ex = x(toTime(ev.from)), e2 = ev.to ? Math.min(x(toTime(ev.to)), w - R) : ex;
             return (

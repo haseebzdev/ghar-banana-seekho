@@ -10,11 +10,11 @@ const BAR = [
   ["Videos", "#videos", "M3 5h18v14H3zM10 9l5 3-5 3z"],
 ];
 
-export default function Header() {
+export default function Header({ base = "" }) {
   const [open, setOpen] = useState(false);
   const [big, setBig] = useState(false);
   const [solid, setSolid] = useState(false);
-  const [active, setActive] = useState("#top");
+  const [active, setActive] = useState(base ? "" : "#top");
 
   useEffect(() => {
     setBig(document.documentElement.dataset.bara === "1");
@@ -25,7 +25,7 @@ export default function Header() {
       (es) => es.forEach((e) => e.isIntersecting && setActive(`#${e.target.id}`)),
       { rootMargin: "-45% 0px -50% 0px" }
     );
-    nav.forEach(([, h]) => { const el = document.querySelector(h); if (el) io.observe(el); });
+    if (!base) nav.forEach(([, h]) => { const el = document.querySelector(h); if (el) io.observe(el); });
     const esc = (e) => e.key === "Escape" && setOpen(false);
     window.addEventListener("keydown", esc);
     return () => { window.removeEventListener("scroll", onScroll); window.removeEventListener("keydown", esc); io.disconnect(); };
@@ -44,10 +44,10 @@ export default function Header() {
     <>
       <header className="head" data-solid={solid || open}>
         <div className="wrap head-in">
-          <a href="#top" className="brand" onClick={() => setOpen(false)}><Logo /><span>Ghar Banana Seekho</span></a>
+          <a href={base || "#top"} className="brand" onClick={() => setOpen(false)}><Logo /><span>Ghar Banana Seekho</span></a>
           <nav className="nav" data-open={open} id="menu" aria-label="Menu">
             {nav.map(([t, h]) => (
-              <a key={h} href={h} aria-current={active === h ? "true" : undefined} onClick={() => setOpen(false)}>{t}</a>
+              <a key={h} href={base + h} aria-current={active === h ? "true" : undefined} onClick={() => setOpen(false)}>{t}</a>
             ))}
           </nav>
           <button type="button" className="bara" aria-pressed={big} onClick={toggleBig}>
@@ -58,9 +58,9 @@ export default function Header() {
           </button>
         </div>
       </header>
-      <nav className="bar" aria-label="Fori links">
+      <nav className="bar" aria-label="Jaldi links">
         {BAR.map(([t, h, d]) => (
-          <a key={h} href={h} aria-current={active === h ? "true" : undefined}>
+          <a key={h} href={base + h} aria-current={active === h ? "true" : undefined}>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d={d} /></svg>{t}
           </a>
         ))}

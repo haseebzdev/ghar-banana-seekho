@@ -47,14 +47,22 @@ Channel ki nayi videos YouTube feed se khud aati hain, har ghante. Agar feed na 
 [{ "id": "VIDEO_ID", "title": "Video ka naam", "date": "2026-12-30" }]
 ```
 
-Guide ke kisi qadam par khaas video lagani ho to `data/guide.js` mein us ke `video` mein ID likhein.
+Isi mein `facebook` aur `instagram` ke post link bhi dal sakte hain, phir video ke neeche teeno jagah ke link aate hain.
+
+Guide ke kisi step par khaas video lagani ho to `data/guide.js` mein us ke `video` mein ID likhein.
 
 ## Baqi matn
 
 - `data/kahani.js`: mehngai ki kahani
 - `data/checklists.js`: teeno checklists
 - `data/faq.js`: sawal jawab
-- `components/Logo.js` aur `app/icon.svg`: logo
-- `components/house/scene.js`: 3D ghar
+- `public/logo.webp`, `app/icon.png`, `app/apple-icon.png`: logo
+- `components/house/scene.js`: homepage wala 3D ghar
+- `data/hamara-ghar.js`: "Hamara ghar" page ka matn
+- `components/ghar/scene.js`: "Hamara ghar" ka 3D
 
 Fonts: Anybody aur Hanken Grotesk, dono SIL Open Font License.
+
+## Hamara ghar page
+
+`/hamara-ghar` abhi test par hai: homepage se link nahi, Google mein nahi aata. Public karne ke liye `app/hamara-ghar/page.js` se `robots` wali line hatayein, `app/sitemap.js` mein page dalein aur homepage par link lagayein.

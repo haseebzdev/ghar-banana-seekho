@@ -21,24 +21,24 @@ export default function Rates() {
     <section className="sec rates" id="rates">
       <div className="wrap">
         <h2>Aaj ka rate, aur 2020 se poora record</h2>
-        <p className="lead">Aakhri update {niceDate(lastUpdated)}. Cheez chunein, neeche us ka graph khulega.</p>
+        <p className="lead">Aakhri update {niceDate(lastUpdated)}. Cheez select karein, neeche us ka graph khulega.</p>
 
-        <div className="mats" role="group" aria-label="Material chunein">
+        <div className="mats" role="group" aria-label="Material select karein">
           {materials.map((x) => (
             <button key={x.id} type="button" aria-pressed={x.id === id} onClick={() => setId(x.id)}>
               <span>{x.name}</span>
               <b>{num(x.marketLow)} <i>se</i> {num(x.marketHigh)}</b>
-              <small>Rs fi {x.unit}</small>
+              <small>Rs per {x.unit}</small>
             </button>
           ))}
         </div>
 
         <PriceChart m={m} a={ok ? a : ""} b={ok ? b : ""} />
-        <p className="hint">{m.note} Taza record {rs(m.points.at(-1).value)}, {niceDate(m.points.at(-1).date)}. Graph ke har nuqte ka source neeche table mein hai.</p>
+        <p className="hint">{m.note} Naya rate {rs(m.points.at(-1).value)}, {niceDate(m.points.at(-1).date)}. Har rate ka source neeche table mein hai.</p>
 
         <div className="compare">
           <div>
-            <h3>Do tareekhon ka muqabla</h3>
+            <h3>Do tareekhon ka farq dekhein</h3>
             <div className="dates">
               <label><span><em>A</em> Pehli tareekh</span><input type="date" min="2020-01-01" value={a} onChange={(e) => setA(e.target.value)} /></label>
               <label><span><em>B</em> Doosri tareekh</span><input type="date" min="2020-01-01" value={b} onChange={(e) => setB(e.target.value)} /></label>
@@ -57,18 +57,18 @@ export default function Rates() {
                   return (
                     <tr key={x.id} data-on={x.id === id}>
                       <th scope="row">{x.name}</th><Cell v={p} /><Cell v={q} />
-                      <td className="diff">{d === null ? "" : d > 0 ? `${d}% izafa` : d < 0 ? `${-d}% kami` : "Barabar"}</td>
+                      <td className="diff">{d === null ? "" : d > 0 ? `${d}% mehnga` : d < 0 ? `${-d}% sasta` : "Same"}</td>
                     </tr>
                   );
                 })}
               </tbody>
             </table>
-          ) : <p className="err" role="alert">2020 ya us ke baad ki dono tareekhein chunein.</p>}
-          <p className="hint">Jis din ka likha hua record nahi, wahan do qareebi records ke darmiyan ka andaza dikhaya jata hai. Records alag shehron aur sources ke hain, is liye percent ko andaza samjhein.</p>
+          ) : <p className="err" role="alert">2020 ya us ke baad ki dono tareekhein select karein.</p>}
+          <p className="hint">Jis din ka pakka rate nahi mila, wahan aage peeche ke rates se andaza lagaya hai. Rates alag shehron ke hain, is liye percent ko bhi andaza samjhein.</p>
         </div>
 
         <details className="records">
-          <summary>{m.name} ke tamam records aur sources</summary>
+          <summary>{m.name} ke sare rates aur sources</summary>
           <div className="scroll">
             <table>
               <thead><tr><th scope="col">Tareekh</th><th scope="col">Rate</th><th scope="col">Range</th><th scope="col">Source</th></tr></thead>
@@ -86,4 +86,4 @@ export default function Rates() {
   );
 }
 
-const Cell = ({ v }) => <td>{v ? <>{rs(v.value)}{v.estimate && <small> andaza</small>}</> : <small>record nahi</small>}</td>;
+const Cell = ({ v }) => <td>{v ? <>{rs(v.value)}{v.estimate && <small> andaza</small>}</> : <small>rate nahi mila</small>}</td>;
