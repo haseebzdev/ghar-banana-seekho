@@ -32,7 +32,7 @@ export default function Checklists() {
       <div className="wrap checks-grid">
         <div className="checks-side">
           <h2>Site par jane se pehle yeh list saath rakhein</h2>
-          <div className="tabs" role="tablist" aria-label="Checklist chunein" onKeyDown={onKey}>
+          <div className="tabs" role="tablist" aria-label="Checklist select karein" onKeyDown={onKey}>
             {checklists.map((c) => (
               <button key={c.id} id={`tab-${c.id}`} type="button" role="tab" aria-selected={c.id === tab} aria-controls="sheet" tabIndex={c.id === tab ? 0 : -1} onClick={() => setTab(c.id)}>
                 {c.tab}<span>{count(c)}/{c.items.length}</span>
@@ -57,9 +57,10 @@ export default function Checklists() {
               );
             })}
           </ul>
-          <p className="sheet-state" aria-live="polite">{all ? "Sab poora hai. Ab kaam shuru karwa sakte hain." : `${list.items.length} mein se ${n} mukammal`}</p>
+          <p className="sheet-state" aria-live="polite">{all ? "Sab ho gaya. Ab kaam shuru karwa sakte hain." : `${list.items.length} mein se ${n} ho gaye`}</p>
           <div className="btns">
             <a className="btn btn-navy" href={waShare(text)} target="_blank" rel="noopener">WhatsApp par bhejein</a>
+            {list.video && <a className="btn btn-ghost" href={`https://www.youtube.com/watch?v=${list.video}`} target="_blank" rel="noopener">Is ki video dekhein</a>}
             <button type="button" className="btn btn-ghost" onClick={() => window.print()}>Print karein</button>
             {n > 0 && <button type="button" className="btn btn-ghost" onClick={clear}>Sab saaf karein</button>}
           </div>

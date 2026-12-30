@@ -19,7 +19,7 @@ export default function Calculator({ grey, labour }) {
   const unit = total > 26000000 ? 5 : 1; // bohat bara ghar ho to 1 eent = 5 lakh
   const bricks = Math.round(total / 100000 / unit);
   const labBricks = Math.round(labourTotal / 100000 / unit);
-  const share = `Grey structure ka andaza (${site.name})\nCovered area: ${num(a)} sq ft\nRate: ${rs(rate)} fi sq ft\nKul: ${lakh(total)}\nMaterial: ${lakh(total - labourTotal)}\nMazdoori: ${lakh(labourTotal)}\n${site.url}/#calculator`;
+  const share = `Grey structure ka andaza (${site.name})\nCovered area: ${num(a)} sq ft\nRate: ${rs(rate)} per sq ft\nKul: ${lakh(total)}\nMaterial: ${lakh(total - labourTotal)}\nMazdoori: ${lakh(labourTotal)}\n${site.url}/#calculator`;
 
   const pair = [["5 marla", 1800], ["10 marla", 3300]];
 
@@ -47,8 +47,8 @@ export default function Calculator({ grey, labour }) {
             </label>
             {a < 100 && <p className="err" role="alert">Kam az kam 100 sq ft likhein.</p>}
 
-            <Range label="Rate fi sq ft, material ke saath" value={rate} set={setRate} min={grey.low} max={grey.high} step={50} />
-            <Range label="Is mein se mazdoori fi sq ft" value={lab} set={setLab} min={labour.low} max={labour.high} step={10} />
+            <Range label="Rate per sq ft, material ke saath" value={rate} set={setRate} min={grey.low} max={grey.high} step={50} />
+            <Range label="Is mein se mazdoori per sq ft" value={lab} set={setLab} min={labour.low} max={labour.high} step={10} />
           </form>
 
           <div className="calc-out">
@@ -70,7 +70,7 @@ export default function Calculator({ grey, labour }) {
         <div className="versus">
           <div className="versus-text">
             <h3>5 marla aur 10 marla mein farq</h3>
-            <p>Plot dugna hota hai, lekin kharcha poora dugna nahi hota, kyun ke 10 marla mein khuli jagah zyada chhorni parti hai. Dono {rs(rate)} fi sq ft par:</p>
+            <p>Plot dugna hota hai, lekin kharcha poora dugna nahi hota, kyun ke 10 marla mein khuli jagah zyada chhorni parti hai. Dono {rs(rate)} per sq ft par:</p>
           </div>
           {pair.map(([t, ar]) => {
             const n = Math.round((ar * rate) / 100000);

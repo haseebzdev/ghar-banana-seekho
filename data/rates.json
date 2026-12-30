@@ -6,7 +6,7 @@
       "unit": "50 kg bori",
       "marketLow": 1500,
       "marketHigh": 1700,
-      "note": "PBS ka hafta-war retail average. Brand aur sheher ke hisaab se farq hota hai.",
+      "note": "Sarkari idaray PBS ka har haftay ka average. Brand aur sheher se rate badalta hai.",
       "points": [
         { "date": "2020-01-05", "value": 511, "source": "Profit / Arif Habib (north)", "url": "https://profit.pakistantoday.com.pk/2020/08/08/is-the-cement-cartel-back-in-action" },
         { "date": "2020-04-15", "value": 497, "source": "Profit / Arif Habib (north)", "url": "https://profit.pakistantoday.com.pk/2020/08/08/is-the-cement-cartel-back-in-action" },
@@ -79,7 +79,7 @@
       "unit": "sq ft, sirf labour",
       "marketLow": 450,
       "marketHigh": 850,
-      "note": "Grey structure ka labour-only theka. Purane saalon ka record kam milta hai.",
+      "note": "Grey structure ka labour-only theka. Purane saalon ke rate kam milte hain.",
       "points": [
         { "date": "2021-07-01", "value": 425, "source": "Shelters Engineering (Lahore)", "url": "https://sheltersengineering.com/gray-structure-cost/" },
         { "date": "2024-07-01", "value": 489, "source": "Shelters Engineering (Lahore)", "url": "https://sheltersengineering.com/gray-structure-cost/" },

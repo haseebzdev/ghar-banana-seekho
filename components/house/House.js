@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState } from "react";
 
 const POSTERS = [0, 1, 2, 3, 4, 5];
-export const STAGES = ["Plot", "Neev", "Pillars", "Deewarein", "Lenter", "Tayyar ghar"];
+export const STAGES = ["Plot", "Bunyaad", "Pillars", "Deewarein", "Lenter", "Tayyar ghar"];
 
 /* 3D ghar. Jab tak 3D load na ho (ya phone par 3D na chale) tasveer dikhti hai. */
 export default function House({ stage, labels = [], alt, use3d = true, minWidth = 0, yaw = 0 }) {

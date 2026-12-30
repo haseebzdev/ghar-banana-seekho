@@ -19,11 +19,11 @@ export default function Guide() {
   return (
     <section className="sec guide" id="guide">
       <div className="wrap">
-        <h2>Plot se finishing tak, das qadam</h2>
+        <h2>Plot se finishing tak, 10 step</h2>
         <p className="lead">Neeche jate jayein, ghar saath saath banta jayega.</p>
         <div className="guide-grid">
           <div className="guide-view">
-            <House stage={steps[on].stage} yaw={-0.42 + on * 0.09} minWidth={900} alt={`Ghar ka marhala: ${STAGES[Math.max(0, Math.round(steps[on].stage))]}`} />
+            <House stage={steps[on].stage} yaw={-0.42 + on * 0.09} minWidth={900} alt={`Ghar ka step: ${STAGES[Math.max(0, Math.round(steps[on].stage))]}`} />
           </div>
           <ol className="steps" ref={list}>
             {steps.map((s, i) => (

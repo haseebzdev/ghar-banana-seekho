@@ -26,8 +26,8 @@ export default function Kahani() {
         <div className="kahani-grid">
           <div className="gauge" aria-hidden="true">
             <div className="gauge-year">{DATES[on][0]}</div>
-            <div className="gauge-row"><span>Sariya, fi kilo</span><b>Rs {num(s)}</b><div className="rod" style={{ width: `${(s / 300) * 100}%` }} /></div>
-            <div className="gauge-row"><span>Cement, fi bori</span><b>Rs {num(c)}</b><div className="sack" style={{ width: `${(c / 1700) * 100}%` }} /></div>
+            <div className="gauge-row"><span>Sariya, per kilo</span><b>Rs {num(s)}</b><div className="rod" style={{ width: `${(s / 300) * 100}%` }} /></div>
+            <div className="gauge-row"><span>Cement, per bori</span><b>Rs {num(c)}</b><div className="sack" style={{ width: `${(c / 1700) * 100}%` }} /></div>
           </div>
           <ol ref={list}>
             {kahani.map((k, i) => (
