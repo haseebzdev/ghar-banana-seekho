@@ -1,6 +1,7 @@
 import localFont from "next/font/local";
 import "./globals.css";
 import { site } from "@/lib/site";
+import { Analytics } from "@vercel/analytics/next";
 
 const display = localFont({ src: "./fonts/anybody.woff2", weight: "100 900", variable: "--font-display", declarations: [{ prop: "font-stretch", value: "50% 150%" }] });
 const body = localFont({ src: "./fonts/hanken.woff2", weight: "100 900", variable: "--font-body" });
@@ -22,7 +23,10 @@ export default function RootLayout({ children }) {
       <head>
         <script dangerouslySetInnerHTML={{ __html: `try{if(localStorage.getItem("bara"))document.documentElement.dataset.bara="1"}catch(e){}` }} />
       </head>
-      <body>{children}</body>
+      <body>
+        {children}
+        <Analytics />
+      </body>
     </html>
   );
 }
